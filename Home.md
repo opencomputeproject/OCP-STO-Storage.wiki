@@ -1,3 +1,5 @@
+<img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/5e8d98b7f05b30509984515129907a1d15e3ea8c.png" width="125" alt="Storage project logo" />
+
 # Welcome to the OCP Storage Project WIKI!
 
 *Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [OCP Policies](https://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.*
