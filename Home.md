@@ -28,9 +28,9 @@ This Project is open to the public and we welcome all those who would like to be
 
 ## Storage Sub-projects/Workstreams
 
-* [Thermal Sim Methodology Workstream](https://www.opencompute.org/w/index.php?title=Storage/Thermal_Sim_Methodology)
-* [NVMe HDD Workstream](https://www.opencompute.org/wiki/Storage/NVMeHDD)
-* [HDD Dynamics Workstream](https://www.opencompute.org/wiki/Storage/HDD_Dynamics)
+* [Thermal Sim Methodology Workstream](https://github.com/opencomputeproject/OCP-STO-TSM-Thermal_Sim_Methodology/wiki)
+* [NVMe HDD Workstream](https://github.com/opencomputeproject/OCP-STO-HDD_NVMe/wiki)
+* [HDD Dynamics Workstream](https://github.com/opencomputeproject/OCP-STO-HDD_Dynamics/wiki)
 
 ## Published Storage Project Contributions
 
